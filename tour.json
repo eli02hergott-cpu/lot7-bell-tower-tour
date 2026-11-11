@@ -1,0 +1,657 @@
+{
+ "plan": "Lot 7 Bell Tower",
+ "unit": "Lot 7 \u00b7 Lifestyle Homes",
+ "start": "front",
+ "nodes": [
+  {
+   "id": "front",
+   "name": "Front of the home",
+   "floor": -1,
+   "look": 9.5,
+   "links": [
+    {
+     "to": "foyer",
+     "label": "Foyer / dining",
+     "yaw": 9.5,
+     "pitch": -3.4
+    }
+   ]
+  },
+  {
+   "id": "porch",
+   "name": "Screened porch",
+   "floor": -1,
+   "look": -129.7,
+   "links": [
+    {
+     "to": "great",
+     "label": "Great room",
+     "yaw": -129.7,
+     "pitch": -12.0
+    },
+    {
+     "to": "rear",
+     "label": "Back yard",
+     "yaw": -60.4,
+     "pitch": -32.1
+    }
+   ]
+  },
+  {
+   "id": "rear",
+   "name": "Back yard",
+   "floor": -1,
+   "look": 163.9,
+   "links": [
+    {
+     "to": "family",
+     "label": "Family room / kitchenette",
+     "yaw": 163.9,
+     "pitch": -5.3
+    },
+    {
+     "to": "porch",
+     "label": "Screened porch",
+     "yaw": -155.1,
+     "pitch": -4.2
+    }
+   ]
+  },
+  {
+   "id": "foyer",
+   "name": "Foyer / dining",
+   "floor": 0,
+   "look": 131.3,
+   "links": [
+    {
+     "to": "halfbath",
+     "label": "Half bath",
+     "yaw": 131.3,
+     "pitch": -12.7
+    },
+    {
+     "to": "kitchen",
+     "label": "Kitchen",
+     "yaw": -22.3,
+     "pitch": -15.8
+    },
+    {
+     "to": "great",
+     "label": "Great room",
+     "yaw": 0.7,
+     "pitch": -10.1
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs - Upstairs hall",
+     "yaw": 89.1,
+     "pitch": 16.2
+    },
+    {
+     "to": "bhalf",
+     "label": "Downstairs - Basement half bath",
+     "yaw": -94.6,
+     "pitch": -72.2
+    },
+    {
+     "to": "family",
+     "label": "Downstairs - Family room / kitchenette",
+     "yaw": 1.0,
+     "pitch": -50.9
+    },
+    {
+     "to": "front",
+     "label": "Front of the home",
+     "yaw": 179.4,
+     "pitch": -12.9
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "floor": 0,
+   "look": -27.3,
+   "links": [
+    {
+     "to": "mud",
+     "label": "Mud room",
+     "yaw": -27.3,
+     "pitch": -28.5
+    },
+    {
+     "to": "great",
+     "label": "Great room",
+     "yaw": 31.9,
+     "pitch": -28.3
+    },
+    {
+     "to": "foyer",
+     "label": "Foyer / dining",
+     "yaw": 149.6,
+     "pitch": -22.6
+    }
+   ]
+  },
+  {
+   "id": "great",
+   "name": "Great room",
+   "floor": 0,
+   "look": -108.2,
+   "links": [
+    {
+     "to": "kitchen",
+     "label": "Kitchen",
+     "yaw": -108.2,
+     "pitch": -14.4
+    },
+    {
+     "to": "foyer",
+     "label": "Foyer / dining",
+     "yaw": -179.7,
+     "pitch": -10.1
+    },
+    {
+     "to": "mud",
+     "label": "Mud room",
+     "yaw": -92.7,
+     "pitch": -10.1
+    },
+    {
+     "to": "porch",
+     "label": "Screened porch",
+     "yaw": -11.5,
+     "pitch": -14.3
+    }
+   ]
+  },
+  {
+   "id": "mud",
+   "name": "Mud room",
+   "floor": 0,
+   "look": -91.0,
+   "links": [
+    {
+     "to": "laundry",
+     "label": "Laundry",
+     "yaw": -91.0,
+     "pitch": -14.4
+    },
+    {
+     "to": "kitchen",
+     "label": "Kitchen",
+     "yaw": 102.8,
+     "pitch": -15.9
+    },
+    {
+     "to": "masterbath",
+     "label": "Master bath",
+     "yaw": -10.4,
+     "pitch": -14.0
+    },
+    {
+     "to": "great",
+     "label": "Great room",
+     "yaw": 90.1,
+     "pitch": -10.1
+    },
+    {
+     "to": "master",
+     "label": "Master bedroom",
+     "yaw": -0.2,
+     "pitch": -10.1
+    },
+    {
+     "to": "garage",
+     "label": "Garage",
+     "yaw": -179.0,
+     "pitch": -26.8
+    }
+   ]
+  },
+  {
+   "id": "laundry",
+   "name": "Laundry",
+   "floor": 0,
+   "look": 89.2,
+   "links": [
+    {
+     "to": "mud",
+     "label": "Mud room",
+     "yaw": 89.2,
+     "pitch": -14.5
+    }
+   ]
+  },
+  {
+   "id": "halfbath",
+   "name": "Half bath",
+   "floor": 0,
+   "look": -76.5,
+   "links": [
+    {
+     "to": "foyer",
+     "label": "Foyer / dining",
+     "yaw": -76.5,
+     "pitch": -24.1
+    }
+   ]
+  },
+  {
+   "id": "master",
+   "name": "Master bedroom",
+   "floor": 0,
+   "look": -150.2,
+   "links": [
+    {
+     "to": "masterbath",
+     "label": "Master bath",
+     "yaw": -150.2,
+     "pitch": -10.1
+    },
+    {
+     "to": "mud",
+     "label": "Mud room",
+     "yaw": 179.6,
+     "pitch": -10.1
+    }
+   ]
+  },
+  {
+   "id": "masterbath",
+   "name": "Master bath",
+   "floor": 0,
+   "look": 30.2,
+   "links": [
+    {
+     "to": "master",
+     "label": "Master bedroom",
+     "yaw": 30.2,
+     "pitch": -10.1
+    },
+    {
+     "to": "mud",
+     "label": "Mud room",
+     "yaw": 56.5,
+     "pitch": -20.9
+    }
+   ]
+  },
+  {
+   "id": "garage",
+   "name": "Garage",
+   "floor": 0,
+   "look": 21.3,
+   "links": [
+    {
+     "to": "mud",
+     "label": "Mud room",
+     "yaw": 21.3,
+     "pitch": -7.4
+    }
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Upstairs hall",
+   "floor": 1,
+   "look": 36.9,
+   "links": [
+    {
+     "to": "bed3",
+     "label": "Bedroom 3",
+     "yaw": 36.9,
+     "pitch": -17.7
+    },
+    {
+     "to": "bath3",
+     "label": "Bath 3",
+     "yaw": -39.8,
+     "pitch": -20.6
+    },
+    {
+     "to": "bed2",
+     "label": "Bedroom 2",
+     "yaw": 166.8,
+     "pitch": -43.7
+    },
+    {
+     "to": "bed5",
+     "label": "Bedroom 5",
+     "yaw": -71.9,
+     "pitch": -19.8
+    },
+    {
+     "to": "foyer",
+     "label": "Main floor - Foyer / dining",
+     "yaw": 117.9,
+     "pitch": -34.7
+    }
+   ]
+  },
+  {
+   "id": "bed2",
+   "name": "Bedroom 2",
+   "floor": 1,
+   "look": 95.0,
+   "links": [
+    {
+     "to": "bath2",
+     "label": "Bath 2",
+     "yaw": 95.0,
+     "pitch": -11.2
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs hall",
+     "yaw": 39.3,
+     "pitch": -13.8
+    }
+   ]
+  },
+  {
+   "id": "bath2",
+   "name": "Bath 2",
+   "floor": 1,
+   "look": -84.3,
+   "links": [
+    {
+     "to": "bed2",
+     "label": "Bedroom 2",
+     "yaw": -84.3,
+     "pitch": -11.1
+    }
+   ]
+  },
+  {
+   "id": "bed3",
+   "name": "Bedroom 3",
+   "floor": 1,
+   "look": -78.2,
+   "links": [
+    {
+     "to": "bath3",
+     "label": "Bath 3",
+     "yaw": -78.2,
+     "pitch": -23.3
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs hall",
+     "yaw": -143.6,
+     "pitch": -17.7
+    },
+    {
+     "to": "bed5",
+     "label": "Bedroom 5",
+     "yaw": -139.8,
+     "pitch": -31.9
+    }
+   ]
+  },
+  {
+   "id": "bath3",
+   "name": "Bath 3",
+   "floor": 1,
+   "look": -0.8,
+   "links": [
+    {
+     "to": "hallbath",
+     "label": "Hall bath",
+     "yaw": -0.8,
+     "pitch": -33.5
+    },
+    {
+     "to": "bed3",
+     "label": "Bedroom 3",
+     "yaw": 102.1,
+     "pitch": -23.3
+    },
+    {
+     "to": "bed4",
+     "label": "Bedroom 4",
+     "yaw": -74.5,
+     "pitch": -27.6
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs hall",
+     "yaw": -110.4,
+     "pitch": -35.5
+    }
+   ]
+  },
+  {
+   "id": "bed4",
+   "name": "Bedroom 4",
+   "floor": 1,
+   "look": 143.3,
+   "links": [
+    {
+     "to": "bath3",
+     "label": "Bath 3",
+     "yaw": 143.3,
+     "pitch": -21.6
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs hall",
+     "yaw": 155.0,
+     "pitch": -11.4
+    },
+    {
+     "to": "bed5",
+     "label": "Bedroom 5",
+     "yaw": 167.2,
+     "pitch": -14.4
+    }
+   ]
+  },
+  {
+   "id": "hallbath",
+   "name": "Hall bath",
+   "floor": 1,
+   "look": -179.5,
+   "links": [
+    {
+     "to": "bath3",
+     "label": "Bath 3",
+     "yaw": -179.5,
+     "pitch": -33.1
+    }
+   ]
+  },
+  {
+   "id": "bed5",
+   "name": "Bedroom 5",
+   "floor": 1,
+   "look": -36.2,
+   "links": [
+    {
+     "to": "bath4",
+     "label": "Bath 4",
+     "yaw": -36.2,
+     "pitch": -14.8
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs hall",
+     "yaw": 90.1,
+     "pitch": -10.1
+    }
+   ]
+  },
+  {
+   "id": "bath4",
+   "name": "Bath 4",
+   "floor": 1,
+   "look": 143.7,
+   "links": [
+    {
+     "to": "bed5",
+     "label": "Bedroom 5",
+     "yaw": 143.7,
+     "pitch": -14.8
+    },
+    {
+     "to": "hall",
+     "label": "Upstairs hall",
+     "yaw": 122.8,
+     "pitch": -28.7
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "name": "Family room / kitchenette",
+   "floor": 2,
+   "look": 178.3,
+   "links": [
+    {
+     "to": "bhalf",
+     "label": "Basement half bath",
+     "yaw": 178.3,
+     "pitch": -16.8
+    },
+    {
+     "to": "foyer",
+     "label": "Main floor - Foyer / dining",
+     "yaw": 141.5,
+     "pitch": 4.0
+    },
+    {
+     "to": "media",
+     "label": "Media / fitness room",
+     "yaw": -44.2,
+     "pitch": -11.3
+    },
+    {
+     "to": "rear",
+     "label": "Back yard",
+     "yaw": 16.8,
+     "pitch": -7.4
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "name": "Media / fitness room",
+   "floor": 2,
+   "look": -32.6,
+   "links": [
+    {
+     "to": "bath5",
+     "label": "Bath 5",
+     "yaw": -32.6,
+     "pitch": -16.8
+    },
+    {
+     "to": "bed7",
+     "label": "Bedroom 7",
+     "yaw": -2.9,
+     "pitch": -11.3
+    },
+    {
+     "to": "bed6",
+     "label": "Bedroom 6",
+     "yaw": -20.1,
+     "pitch": -11.2
+    },
+    {
+     "to": "family",
+     "label": "Family room / kitchenette",
+     "yaw": 33.7,
+     "pitch": -25.5
+    }
+   ]
+  },
+  {
+   "id": "bed6",
+   "name": "Bedroom 6",
+   "floor": 2,
+   "look": 158.4,
+   "links": [
+    {
+     "to": "bath5",
+     "label": "Bath 5",
+     "yaw": 158.4,
+     "pitch": -13.2
+    }
+   ]
+  },
+  {
+   "id": "bed7",
+   "name": "Bedroom 7",
+   "floor": 2,
+   "look": -170.4,
+   "links": [
+    {
+     "to": "bath5",
+     "label": "Bath 5",
+     "yaw": -170.4,
+     "pitch": -18.2
+    },
+    {
+     "to": "family",
+     "label": "Family room / kitchenette",
+     "yaw": 173.3,
+     "pitch": -16.9
+    }
+   ]
+  },
+  {
+   "id": "bbath",
+   "name": "Basement bath",
+   "floor": 2,
+   "look": -2.8,
+   "links": [
+    {
+     "to": "bath5",
+     "label": "Bath 5",
+     "yaw": -2.8,
+     "pitch": -30.2
+    }
+   ]
+  },
+  {
+   "id": "bath5",
+   "name": "Bath 5",
+   "floor": 2,
+   "look": 176.0,
+   "links": [
+    {
+     "to": "bbath",
+     "label": "Basement bath",
+     "yaw": 176.0,
+     "pitch": -30.2
+    },
+    {
+     "to": "media",
+     "label": "Media / fitness room",
+     "yaw": 54.3,
+     "pitch": -41.7
+    }
+   ]
+  },
+  {
+   "id": "bhalf",
+   "name": "Basement half bath",
+   "floor": 2,
+   "look": 72.8,
+   "links": [
+    {
+     "to": "family",
+     "label": "Family room / kitchenette",
+     "yaw": 72.8,
+     "pitch": -27.9
+    },
+    {
+     "to": "foyer",
+     "label": "Main floor - Foyer / dining",
+     "yaw": 86.3,
+     "pitch": 10.4
+    }
+   ]
+  }
+ ]
+}
