@@ -879,15 +879,9 @@ button { font: inherit; color: inherit; }
 <aside class="board" id="board" hidden aria-label="Finish choices">
   <header><h2 id="bTitle">Choices in this room</h2><button class="x" id="bClose" type="button" aria-label="Close the choices">✕</button></header>
   <div class="body" id="bBody"></div>
-  <footer><div class="busy" id="bBusy" aria-live="polite"></div><button class="btn ghost" id="bAll" type="button">See all my selections</button><button class="btn" id="bConfirm" type="button">Confirm all selections</button></footer>
+  <footer><div class="busy" id="bBusy" aria-live="polite"></div></footer>
 </aside>
-<div class="sheet" id="sheet" hidden>
-  <div class="card" role="dialog" aria-modal="true" aria-labelledby="sTitle">
-    <div><h2 id="sTitle">My selections</h2><p class="hint" id="sSub">Check every line, then confirm.</p></div>
-    <div class="tbl"><table><thead><tr><th>Selection</th><th>Choice</th></tr></thead><tbody id="sBody"></tbody></table></div>
-    <div class="acts"><button class="btn ghost" id="sBack" type="button">Back to the house</button><button class="btn" id="sConfirm" type="button">Confirm all selections</button></div>
-  </div>
-</div>
+
 <nav class="t-rooms" id="tRooms" aria-label="Rooms"></nav>
 <div class="t-help" id="tHelp"><span class="desk">Drag to look around · Click an arrow or a room below to move</span><span class="touch">Drag to look around · Tap an arrow or a room below to move</span></div>
 <div class="t-loading" id="tLoading"><div><span class="spin"></span><p>Loading the home…</p></div></div>
@@ -976,24 +970,6 @@ function renderBoard() {
 const openBoard = (on) => { board.hidden = !on; $("#tChoices").setAttribute("aria-expanded", String(on)); if (on) renderBoard(); };
 $("#tChoices").onclick = () => openBoard(board.hidden);
 $("#bClose").onclick = () => openBoard(false);
-let confirmed = false;
-function sheet(show, done) {
-  $("#sheet").hidden = !show; if (!show) return;
-  const tb = $("#sBody"); tb.innerHTML = "";
-  const order = ["Exterior", "Interior"];
-  Object.keys(SEL.slots).sort((a, b) => order.indexOf(SEL.slots[a].group) - order.indexOf(SEL.slots[b].group)).forEach((sid) => {
-    const s = SEL.slots[sid], o = optOf(sid, cur(sid));
-    const std = cur(sid) === s.default ? ` <span class="std">(standard)</span>` : "";
-    tb.insertAdjacentHTML("beforeend", `<tr><td>${s.label}</td><td><span class="chip" style="background-image:url(${o.sw})"></span>${o.name}${std}</td></tr>`);
-  });
-  $("#sTitle").textContent = done ? "Selections confirmed" : "My selections";
-  $("#sSub").textContent = done ? "Thank you. Lifestyle Homes has your selections for Lot 7 Bell Tower and will follow up with pricing and next steps." : "Check every line, then confirm.";
-  $("#sConfirm").hidden = done; $("#sBack").textContent = done ? "Start over" : "Back to the house";
-}
-$("#bAll").onclick = () => sheet(true, false);
-$("#bConfirm").onclick = () => sheet(true, false);
-$("#sConfirm").onclick = () => { confirmed = true; sheet(true, true); };
-$("#sBack").onclick = () => { if (confirmed) { confirmed = false; for (const k in pick) delete pick[k]; savePicks(); refresh(); } sheet(false); if (!board.hidden) renderBoard(); };
 const pendingRefresh = Object.keys(pick).length > 0;
 const rooms = $("#tRooms");
 const LVL = { "-1": "Outside", 0: "Main floor", 1: "Upstairs", 2: "Basement" };
